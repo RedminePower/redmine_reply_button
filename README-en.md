@@ -3,7 +3,7 @@
 > [!Tip]
 > With [redmine_studio_plugin](https://github.com/RedminePower/redmine_studio_plugin), you can manage this feature along with other useful features in one place.
 >
-> Also, combined with the [Redmine Studio](https://www.redmine-power.com/) app, you can enjoy an even better Redmine experience.
+> Also, combined with the [Redmine Studio](https://www.redmine-power.com/en/) app, you can enjoy an even better Redmine experience.
 
 ## Overview
 
